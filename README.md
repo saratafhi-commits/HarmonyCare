@@ -35,9 +35,4 @@ Project in development.
 ## Team
 Université Sidi Mohamed Ben Abdellah (Fès): Sara Tafhi (leader), Hajar Bouchama, Youssra Benmansour.
 Instructor: Mohammed Fattah.
-## Status
-Project in development.
 
-## Team
-Université Sidi Mohamed Ben Abdellah (Fès): Sara Tafhi (leader), Hajar Bouchama, Youssra Benmansour.
-Instructor: Mohammed Fattah.
