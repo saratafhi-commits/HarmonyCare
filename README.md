@@ -1,7 +1,6 @@
 # HarmonyCare
 
-Human-confirmed AI agent that keeps hospital operating rooms on schedule, built on Huawei Cloud.
-11th Huawei ICT Competition, Innovation track.
+HarmonyCare: when every minute in the operating room counts, AI suggests and humans decide. Built on Huawei Cloud for the Innovation Track of the 11th Huawei ICT Competition.
 
 ## Main functions
 - Readiness checks before each operation
